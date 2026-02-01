@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:openapi.data.uwaterloo.ca)",
+      "WebFetch(domain:uwaterloo.ca)",
+      "WebFetch(domain:github.com)",
+      "Bash(shopt:*)",
+      "WebFetch(domain:uwaterloo.atlassian.net)",
+      "Bash(npx create-next-app:*)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(xcopy \"C:\\\\Users\\\\aayan\\\\lecture-radar-temp\\\\*\" \"C:\\\\Users\\\\aayan\\\\Lecture Finder\"\" /E /H /Y && rmdir /S /Q \"C:Usersaayanlecture-radar-temp \")",
+      "Bash(npm install)",
+      "Bash(npm run build:*)"
+    ]
+  }
+}
